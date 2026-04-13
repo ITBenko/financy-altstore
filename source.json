@@ -1,0 +1,59 @@
+{
+  "name": "Financy",
+  "subtitle": "Your finance companion.",
+  "description": "Financy helps you track expenses, manage budgets, set savings goals, and split costs with friends — all in one clean, intuitive app.",
+  "iconURL": "https://raw.githubusercontent.com/ITBenko/financy-altstore/main/icon.png",
+  "tintColor": "#D97706",
+  "apps": [
+    {
+      "name": "Financy",
+      "bundleIdentifier": "com.financy.app",
+      "developerName": "Salim Moutalib",
+      "subtitle": "Your finance companion.",
+      "localizedDescription": "Financy helps you take control of your finances with a beautiful, intuitive interface.\n\n• Track expenses across categories like food, transport, entertainment, and more\n• Monitor your monthly budget with real-time progress\n• Set and track savings goals\n• Create shared expense trackers with friends and roommates\n• View detailed analytics with weekly trends and category breakdowns\n• Get spending forecasts based on your habits\n• Income tracking with recurring entries\n• Multi-currency support with built-in converter",
+      "iconURL": "https://raw.githubusercontent.com/ITBenko/financy-altstore/main/icon.png",
+      "tintColor": "#D97706",
+      "category": "lifestyle",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ITBenko/financy-altstore/main/screenshot_home.png",
+        "https://raw.githubusercontent.com/ITBenko/financy-altstore/main/screenshot_budget.png",
+        "https://raw.githubusercontent.com/ITBenko/financy-altstore/main/screenshot_analytics.png"
+      ],
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "2",
+          "date": "2026-04-10",
+          "localizedDescription": "Financy v1.0.1\n\n• Custom categories management\n• Apple Pay transaction sync via FinanceKit\n• Date picker for expenses\n• Tracker expenses list view\n• Edit profile & categories settings\n• Revamped analytics, budget & home screens\n• Income tracking enhancements",
+          "downloadURL": "https://github.com/ITBenko/financy-altstore/releases/download/v1.0.1/financy.ipa",
+          "size": 9189412,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-04-10",
+          "localizedDescription": "Initial release of Financy!\n\n• Expense tracking with categories\n• Budget monitoring\n• Savings goals\n• Shared expense trackers\n• Analytics & forecasts\n• Income tracking\n• Currency converter",
+          "downloadURL": "https://github.com/ITBenko/financy-altstore/releases/download/v1.0.0/financy.ipa",
+          "size": 10223094,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "Financy is here!",
+      "identifier": "financy-launch",
+      "caption": "Track expenses, manage budgets, and reach your savings goals.",
+      "date": "2026-04-10",
+      "tintColor": "#D97706",
+      "notify": true,
+      "appID": "com.financy.app"
+    }
+  ]
+}
